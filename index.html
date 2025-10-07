@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>九条ネギと千年の調べ ～京都中学生異変録～ | 劇場公開</title>
+    <meta name="description" content="古都京都に眠る千年の秘密。普通の中学生たちが挑む、未知なる脅威。SF×ホラー×ファンタジーが交差する、青春と恋の物語。">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700;900&family=Noto+Serif+JP:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">九条ネギと千年の調べ</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-wrapper">
+        <div class="nav-container">
+            <div class="logo">九条ネギと千年の調べ</div>
+            <ul class="nav-menu">
+                <li><a href="#hero">HOME</a></li>
+                <li><a href="#story">STORY</a></li>
+                <li><a href="#characters">CAST</a></li>
+                <li><a href="#timeline">TIMELINE</a></li>
+                <li><a href="#world">WORLD</a></li>
+                <li><a href="#media">MEDIA</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Background -->
+    <section id="hero" class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="movie.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-label">劇場公開作品</div>
+            <div class="hero-genre">SF × HORROR × FANTASY</div>
+            <h1 class="hero-title">
+                <span class="title-kanji">九条ネギと</span>
+                <span class="title-kanji">千年の調べ</span>
+            </h1>
+            <div class="hero-subtitle">～京都中学生異変録～</div>
+            <div class="hero-tagline">
+                古都に眠る千年の秘密<br>
+                中学生たちが挑む、未知なる脅威
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">HEROES</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">1000</div>
+                    <div class="stat-label">YEARS</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">CHAPTERS</div>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <button class="cta-button primary" onclick="document.getElementById('trailer-modal').style.display='flex'">
+                    <span>▶</span> 予告編を見る
+                </button>
+                <button class="cta-button secondary" onclick="document.getElementById('story').scrollIntoView({behavior: 'smooth'})">
+                    ストーリーを読む
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"></div>
+            <div class="scroll-text">SCROLL</div>
+        </div>
+    </section>
+
+    <!-- Trailer Modal -->
+    <div id="trailer-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="document.getElementById('trailer-modal').style.display='none'">&times;</span>
+            <video controls autoplay class="modal-video">
+                <source src="movie.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <!-- Story Synopsis -->
+    <section id="story" class="story-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">STORY</h2>
+                <div class="section-subtitle">物語</div>
+            </div>
+
+            <div class="story-hero">
+                <img src="image.png" alt="九条ネギと千年の調べ" class="story-image">
+            </div>
+
+            <div class="story-content">
+                <div class="story-lead">
+                    <p class="lead-text">京都の夕暮れは、いつものように静謐で美しかった。</p>
+                    <p>しかし、九条大路沿いの畑では、誰も気づかない微細な変化が始まっていた。九条ネギの葉が、風もないのに微かに震えている。土の奥深くで、何かが目覚めようとしていた——<strong>千年の眠りから</strong>。</p>
+                </div>
+
+                <div class="story-synopsis">
+                    <div class="synopsis-card">
+                        <div class="synopsis-icon">🎙️</div>
+                        <h3>放送部部長・田中悠斗</h3>
+                        <p>音響機器を愛する中学2年生。密かに想いを寄せる美咲からの奇妙な依頼が、運命の歯車を回し始める。</p>
+                    </div>
+                    <div class="synopsis-card">
+                        <div class="synopsis-icon">🌱</div>
+                        <h3>園芸部・桜井美咲</h3>
+                        <p>屋上の九条ネギから聞こえる不気味な音。植物との対話能力を持つ彼女が、異変の鍵を握る。</p>
+                    </div>
+                    <div class="synopsis-card">
+                        <div class="synopsis-icon">🔬</div>
+                        <h3>科学部・神崎蓮</h3>
+                        <p>学年トップの秀才が分析した、未知の有機化合物と微弱な電磁波。これは科学だけでは説明できない。</p>
+                    </div>
+                    <div class="synopsis-card">
+                        <div class="synopsis-icon">🏮</div>
+                        <h3>転校生・古川綾音</h3>
+                        <p>千年前、陰陽師が創り出した守護の植物。封印が破られた今、京都全体が危機に瀕する。</p>
+                    </div>
+                </div>
+
+                <div class="story-climax">
+                    <p>音響技術、科学的分析、植物との対話、古の術——</p>
+                    <p class="climax-highlight">四人の力が一つになる時、<br>千年の調べが現代に蘇る。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infographic Stats -->
+    <section class="infographic-section">
+        <div class="container">
+            <div class="infographic-grid">
+                <div class="info-card" data-count="1000">
+                    <div class="info-number">0</div>
+                    <div class="info-unit">年</div>
+                    <div class="info-label">封印されていた守護植物</div>
+                </div>
+                <div class="info-card" data-count="4">
+                    <div class="info-number">0</div>
+                    <div class="info-unit">人</div>
+                    <div class="info-label">運命に選ばれた中学生</div>
+                </div>
+                <div class="info-card" data-count="6">
+                    <div class="info-number">0</div>
+                    <div class="info-unit">章</div>
+                    <div class="info-label">古都を揺るがす異変</div>
+                </div>
+                <div class="info-card" data-count="1">
+                    <div class="info-number">0</div>
+                    <div class="info-unit">つの答え</div>
+                    <div class="info-label">音と光が導く未来</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Characters -->
+    <section id="characters" class="characters-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">CHARACTERS</h2>
+                <div class="section-subtitle">登場人物</div>
+            </div>
+
+            <div class="characters-grid">
+                <!-- Character 1: Yuuto -->
+                <div class="character-card">
+                    <div class="character-image">
+                        <div class="character-placeholder gradient-blue">
+                            <div class="character-initial">悠斗</div>
+                        </div>
+                        <div class="character-badge">PROTAGONIST</div>
+                    </div>
+                    <div class="character-info">
+                        <div class="character-name-jp">田中悠斗</div>
+                        <div class="character-name-en">TANAKA YUUTO</div>
+                        <div class="character-role">放送部部長 | 中学2年生</div>
+                        <p class="character-desc">音響機器を愛する少年。将来は音響エンジニアを夢見る。千年前の封印の歌を、現代の技術で再現する。</p>
+                        <div class="character-stats">
+                            <div class="stat-row">
+                                <span class="stat-name">技術力</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="95"></div>
+                                </div>
+                                <span class="stat-value">95</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-name">勇気</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="85"></div>
+                                </div>
+                                <span class="stat-value">85</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-name">リーダーシップ</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="88"></div>
+                                </div>
+                                <span class="stat-value">88</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Character 2: Misaki -->
+                <div class="character-card">
+                    <div class="character-image">
+                        <div class="character-placeholder gradient-green">
+                            <div class="character-initial">美咲</div>
+                        </div>
+                        <div class="character-badge">HEROINE</div>
+                    </div>
+                    <div class="character-info">
+                        <div class="character-name-jp">桜井美咲</div>
+                        <div class="character-name-en">SAKURAI MISAKI</div>
+                        <div class="character-role">園芸部 | 中学2年生</div>
+                        <p class="character-desc">太陽のような明るい笑顔。植物との対話能力を持ち、暴走する九条ネギに語りかける。悠斗の想い人。</p>
+                        <div class="character-stats">
+                            <div class="stat-row">
+                                <span class="stat-name">共感力</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="98"></div>
+                                </div>
+                                <span class="stat-value">98</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-name">優しさ</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="100"></div>
+                                </div>
+                                <span class="stat-value">100</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-name">植物知識</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="92"></div>
+                                </div>
+                                <span class="stat-value">92</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Character 3: Ren -->
+                <div class="character-card">
+                    <div class="character-image">
+                        <div class="character-placeholder gradient-purple">
+                            <div class="character-initial">蓮</div>
+                        </div>
+                        <div class="character-badge">SCIENTIST</div>
+                    </div>
+                    <div class="character-info">
+                        <div class="character-name-jp">神崎蓮</div>
+                        <div class="character-name-en">KANZAKI REN</div>
+                        <div class="character-role">科学部 | 中学2年生</div>
+                        <p class="character-desc">学年トップの秀才。冷静な分析力で異変の真相に迫り、電磁波の周波数を微調整する科学的サポート役。</p>
+                        <div class="character-stats">
+                            <div class="stat-row">
+                                <span class="stat-name">分析力</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="100"></div>
+                                </div>
+                                <span class="stat-value">100</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-name">論理性</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="95"></div>
+                                </div>
+                                <span class="stat-value">95</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-name">冷静さ</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="97"></div>
+                                </div>
+                                <span class="stat-value">97</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Character 4: Ayane -->
+                <div class="character-card">
+                    <div class="character-image">
+                        <div class="character-placeholder gradient-red">
+                            <div class="character-initial">綾音</div>
+                        </div>
+                        <div class="character-badge">MYSTIC</div>
+                    </div>
+                    <div class="character-info">
+                        <div class="character-name-jp">古川綾音</div>
+                        <div class="character-name-en">FURUKAWA AYANE</div>
+                        <div class="character-role">転校生 | 中学2年生</div>
+                        <p class="character-desc">京都の古い家系出身。千年の秘密を知る少女が、封印の術を現代に蘇らせる。陰陽師の末裔。</p>
+                        <div class="character-stats">
+                            <div class="stat-row">
+                                <span class="stat-name">神秘力</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="92"></div>
+                                </div>
+                                <span class="stat-value">92</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-name">古代知識</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="90"></div>
+                                </div>
+                                <span class="stat-value">90</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-name">直感</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" data-width="88"></div>
+                                </div>
+                                <span class="stat-value">88</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">TIMELINE</h2>
+                <div class="section-subtitle">物語の流れ</div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">00</div>
+                    <div class="timeline-content">
+                        <div class="timeline-chapter">プロローグ</div>
+                        <h3>古都に響く異音</h3>
+                        <p>京都の夕暮れ。九条大路沿いの畑で、九条ネギが風もないのに震えている。千年の眠りから、何かが目覚めようとしていた。</p>
+                        <div class="timeline-tags">
+                            <span class="tag">京都</span>
+                            <span class="tag">九条ネギ</span>
+                            <span class="tag">異変</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">01</div>
+                    <div class="timeline-content">
+                        <div class="timeline-chapter">第一章</div>
+                        <h3>放送部と園芸部の出会い</h3>
+                        <p>悠斗は美咲から奇妙な依頼を受ける。屋上の九条ネギから聞こえる、まるで歌のような音の録音。運命の出会いが始まる。</p>
+                        <div class="timeline-tags">
+                            <span class="tag">出会い</span>
+                            <span class="tag">録音</span>
+                            <span class="tag">青春</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">02</div>
+                    <div class="timeline-content">
+                        <div class="timeline-chapter">第二章</div>
+                        <h3>科学部の分析と異変の発見</h3>
+                        <p>蓮が分析装置で検出した、未知の有機化合物と微弱な電磁波。録音された音は、ただの植物の音ではなかった。</p>
+                        <div class="timeline-tags">
+                            <span class="tag">科学</span>
+                            <span class="tag">分析</span>
+                            <span class="tag">電磁波</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">03</div>
+                    <div class="timeline-content">
+                        <div class="timeline-chapter">第三章</div>
+                        <h3>転校生の登場と古の秘密</h3>
+                        <p>綾音が明かす千年の秘密。平安京を守るため陰陽師が創った守護の植物。封印が破られ、京都全体が危機に瀕する。</p>
+                        <div class="timeline-tags">
+                            <span class="tag">陰陽師</span>
+                            <span class="tag">封印</span>
+                            <span class="tag">秘密</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">04</div>
+                    <div class="timeline-content">
+                        <div class="timeline-chapter">第四章</div>
+                        <h3>夜の恐怖と迫りくる危機</h3>
+                        <p>夜の学校で目撃した、這い出す白い触手。生命エネルギーを求める異形。悠斗が美咲を守り、二人の心が通い合う。</p>
+                        <div class="timeline-tags">
+                            <span class="tag">ホラー</span>
+                            <span class="tag">恋</span>
+                            <span class="tag">危機</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">05</div>
+                    <div class="timeline-content">
+                        <div class="timeline-chapter">第五章</div>
+                        <h3>音響技術と古の術の融合</h3>
+                        <p>音響技術、科学的分析、植物との対話、古の術。四人の力を合わせ、千年前の封印の歌を現代の技術で再現する。</p>
+                        <div class="timeline-tags">
+                            <span class="tag">融合</span>
+                            <span class="tag">技術</span>
+                            <span class="tag">チーム</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">06</div>
+                    <div class="timeline-content">
+                        <div class="timeline-chapter">第六章</div>
+                        <h3>最終決戦 ～千年の調べ～</h3>
+                        <p>京都を覆う巨大な根のネットワーク。屋上で決行される最後の作戦。千年の旋律が響き渡り、異変が鎮められる。</p>
+                        <div class="timeline-tags">
+                            <span class="tag">決戦</span>
+                            <span class="tag">音波</span>
+                            <span class="tag">勝利</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">∞</div>
+                    <div class="timeline-content">
+                        <div class="timeline-chapter">エピローグ</div>
+                        <h3>新しい日常</h3>
+                        <p>平和が戻った京都。四人の絆はより深まり、新たな日常が始まる。古都にはまだまだ不思議な秘密が眠っている。</p>
+                        <div class="timeline-tags">
+                            <span class="tag">友情</span>
+                            <span class="tag">日常</span>
+                            <span class="tag">未来</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- World -->
+    <section id="world" class="world-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">WORLD</h2>
+                <div class="section-subtitle">世界観</div>
+            </div>
+
+            <div class="world-grid">
+                <div class="world-card">
+                    <div class="world-icon">🏯</div>
+                    <h3>舞台：古都京都</h3>
+                    <p>千年の歴史を誇る京都。東寺の五重塔、鴨川の流れ、九条大路。美しい景観の裏に隠された、陰陽師の遺産と封印の秘密。</p>
+                </div>
+
+                <div class="world-card">
+                    <div class="world-icon">🌿</div>
+                    <h3>九条ネギの秘密</h3>
+                    <p>平安時代、都を守るため陰陽師が創造した守護植物。強大すぎる力ゆえに封印されていたが、何者かが封印を破った。</p>
+                </div>
+
+                <div class="world-card">
+                    <div class="world-icon">🔬</div>
+                    <h3>科学と神秘の融合</h3>
+                    <p>音響技術、電磁波分析、植物コミュニケーション、古の封印術。現代科学と古代の神秘が交差する、新しいファンタジー。</p>
+                </div>
+
+                <div class="world-card">
+                    <div class="world-icon">🎓</div>
+                    <h3>青山中学校</h3>
+                    <p>放送部、園芸部、科学部。それぞれの専門性を持つ中学生たちが集まる学校。普通の日常が、世界を救う戦いの舞台となる。</p>
+                </div>
+
+                <div class="world-card">
+                    <div class="world-icon">🎵</div>
+                    <h3>音と光の封印術</h3>
+                    <p>千年前の陰陽師が使った封印術。特定の周波数の音波と光の組み合わせが、異変を鎮める唯一の方法。</p>
+                </div>
+
+                <div class="world-card">
+                    <div class="world-icon">💚</div>
+                    <h3>青春と恋と友情</h3>
+                    <p>危機の中で芽生える淡い恋心。仲間との絆。普通の中学生の純粋な心が、強大な力に立ち向かう原動力となる。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Gallery -->
+    <section id="media" class="media-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">MEDIA</h2>
+                <div class="section-subtitle">メディア</div>
+            </div>
+
+            <div class="media-grid">
+                <div class="media-item video-item">
+                    <video controls poster="image.png">
+                        <source src="movie.mp4" type="video/mp4">
+                    </video>
+                    <div class="media-label">予告編映像</div>
+                </div>
+
+                <div class="media-item image-item">
+                    <img src="image.png" alt="九条ネギと千年の調べ メインビジュアル">
+                    <div class="media-label">メインビジュアル</div>
+                </div>
+
+                <div class="media-item audio-item">
+                    <div class="audio-player">
+                        <div class="audio-artwork">
+                            <div class="audio-icon">🎵</div>
+                        </div>
+                        <div class="audio-info">
+                            <div class="audio-title">主題歌「千年の調べ」</div>
+                            <div class="audio-artist">Original Soundtrack</div>
+                        </div>
+                        <audio controls>
+                            <source src="song.mp3" type="audio/mpeg">
+                        </audio>
+                    </div>
+                    <div class="media-label">主題歌</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">この古都には、まだまだ<br>不思議な秘密が眠っている</h2>
+                <p class="cta-text">そして、それを守るのは、僕らのような普通の中学生の、<br>純粋な心と友情、そして愛なのだということを。</p>
+                <div class="cta-buttons">
+                    <button class="cta-button primary large" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                        最初から見る
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="footer-title">九条ネギと千年の調べ</div>
+                    <div class="footer-subtitle">～京都中学生異変録～</div>
+                </div>
+                <nav class="footer-nav">
+                    <a href="#hero">HOME</a>
+                    <a href="#story">STORY</a>
+                    <a href="#characters">CAST</a>
+                    <a href="#timeline">TIMELINE</a>
+                    <a href="#world">WORLD</a>
+                    <a href="#media">MEDIA</a>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 九条ネギと千年の調べ Project. All Rights Reserved.</p>
+                <p class="footer-tagline">SF × HORROR × FANTASY</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
